@@ -1,0 +1,121 @@
+index.html
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আমার ব্যক্তিগত ওয়েবসাইট</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f5f8;
+      color: #202938;
+    }
+    header {
+      background: #123b43;
+      color: white;
+      padding: 24px 7%;
+    }
+    header h1 { margin: 0 0 8px; }
+    nav { margin-top: 20px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 18px;
+    }
+    main {
+      max-width: 1100px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+    .welcome {
+      background: white;
+      padding: 30px;
+      border-radius: 14px;
+      margin-bottom: 25px;
+    }
+    .modules {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+    .module {
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid #e1e6eb;
+    }
+    .module h3 { margin-top: 0; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>আমার ওয়েবসাইট</h1>
+    <p>আমার নিজের ডিজিটাল প্ল্যাটফর্ম</p>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#modules">Modules</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>স্বাগতম!</h2>
+      <p>এটি আমার ব্যক্তিগত ওয়েবসাইট।
+      এখানে লেখালেখি, ব্যবসা, প্রকাশনা এবং
+      বিভিন্ন দরকারি টুল যুক্ত করা হবে।</p>
+    </section>
+
+    <section id="modules">
+      <h2>আমার মডিউলসমূহ</h2>
+      <div class="modules">
+
+        <div class="module">
+          <h3>✍️ Writing</h3>
+          <p>নিজের লেখা সংরক্ষণ ও প্রকাশ।</p>
+        </div>
+
+        <div class="module">
+          <h3>🛍️ Shop</h3>
+          <p>ডিজিটাল ও ফিজিক্যাল পণ্য।</p>
+        </div>
+
+        <div class="module">
+          <h3>📚 Library</h3>
+          <p>বই ও বিভিন্ন প্রকাশনা।</p>
+        </div>
+
+        <div class="module">
+          <h3>🧰 Tools</h3>
+          <p>বিভিন্ন দরকারি অনলাইন টুল।</p>
+        </div>
+
+        <div class="module">
+          <h3>📊 Dashboard</h3>
+          <p>নিজের কাজ ও তথ্যের ব্যবস্থাপনা।</p>
+        </div>
+
+        <div class="module">
+          <h3>⚙️ Admin Panel</h3>
+          <p>ওয়েবসাইটের মডিউল নিয়ন্ত্রণ।</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer id="about">
+    © My Personal Website
+  </footer>
+
+</body>
+</html>
